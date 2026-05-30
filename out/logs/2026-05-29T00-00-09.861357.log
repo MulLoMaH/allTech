@@ -1,0 +1,11 @@
+2026-05-29T00-00:09.898110	INFO	kafka/kafka.go:34	event Publisher created successfully
+2026-05-29T00-00:09.899965	INFO	auth_service/main.go:120	start HTTP server...
+2026-05-29T00-00:38.637104	WARN	service/register_user.go:50	error publish user for broker	{"error": "не удалось отправить сообщение: [3] Unknown Topic Or Partition: the request is for a topic or partition that does not exist on this broker"}
+2026-05-29T00-03:12.467962	DEBUG	http/get_user.go:14	error get user	{"error": "no query params"}
+2026-05-29T00-03:31.167314	DEBUG	http/get_user.go:14	error get user	{"error": "no query params"}
+2026-05-29T00-03:44.705434	DEBUG	http/get_user.go:14	error get user	{"error": "no query params"}
+2026-05-29T00-05:05.373415	DEBUG	http/get_user.go:14	error get user	{"error": "no query params"}
+2026-05-29T00-05:15.758657	DEBUG	http/get_user.go:14	error get user	{"error": "no query params"}
+2026-05-29T00-06:10.619574	DEBUG	http/get_user.go:14	error get user	{"error": "no query params"}
+2026-05-29T00-06:36.296465	INFO	service/get_user.go:30	get user from redis	{"user": "Pavel"}
+2026-05-29T00-06:40.249089	INFO	service/get_user.go:30	get user from redis	{"user": "Pavel"}
